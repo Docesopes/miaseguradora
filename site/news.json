@@ -1,6 +1,41 @@
 {
- "updated": "15/12/2026",
+ "updated": "16/12/2026",
  "items": [
+  {
+   "title": "Este es el cronograma para que las aseguradoras implementen los nuevos sistemas de información",
+   "url": "https://100seguro.com.ar/este-es-el-cronograma-para-que-las-aseguradoras-implementen-los-nuevos-sistemas-de-informacion/",
+   "source": "100% Seguro",
+   "date": "2026-12-15",
+   "date_label": "15 dic 2026"
+  },
+  {
+   "title": "Nuevo Régimen de Información de la SSN: fechas límite, desafíos para las aseguradoras y el aporte de la tecnología",
+   "url": "https://100seguro.com.ar/nuevo-regimen-de-informacion-de-la-ssn-fechas-limite-desafios-para-las-aseguradoras-y-el-aporte-de-la-tecnologia/",
+   "source": "100% Seguro",
+   "date": "2026-12-15",
+   "date_label": "15 dic 2026"
+  },
+  {
+   "title": "La SSN concedió la apelación de una aseguradora contra una inhibición general de bienes",
+   "url": "https://100seguro.com.ar/la-ssn-concedio-la-apelacion-de-una-aseguradora-contra-una-inhibicion-general-de-bienes/",
+   "source": "100% Seguro",
+   "date": "2026-12-15",
+   "date_label": "15 dic 2026"
+  },
+  {
+   "title": "SSN. Régimen de Información, fechas límites y desafíos con el aporte de tecnología",
+   "url": "https://www.prensaaseguradora.com/post/ssn-r%C3%A9gimen-de-informaci%C3%B3n-fechas-l%C3%ADmites-y-desaf%C3%ADos-con-el-aporte-de-tecnolog%C3%ADa",
+   "source": "Prensa Aseguradora",
+   "date": "2026-12-15",
+   "date_label": "15 dic 2026"
+  },
+  {
+   "title": "La SSN prohibió a Libra Seguros celebrar nuevos contratos por un déficit de cobertura de casi $9.523 millones",
+   "url": "https://elseguroenaccion.com.ar/la-ssn-prohibio-a-libra-seguros-celebrar-nuevos-contratos-por-un-deficit-de-cobertura-de-casi-9-523-millones/",
+   "source": "El Seguro en Acción",
+   "date": "2026-12-13",
+   "date_label": "13 dic 2026"
+  },
   {
    "title": "Galicia Seguros. Proceso de integración con la fusión de sus aseguradoras",
    "url": "https://www.prensaaseguradora.com/post/galicia-seguros-proceso-de-integraci%C3%B3n-con-la-fusi%C3%B3n-de-sus-aseguradoras",
@@ -9,11 +44,18 @@
    "date_label": "11 dic 2026"
   },
   {
-   "title": "SSN. La Producción de octubre cayó 5% mensual pero en alza en Riesgos del Trabajo",
-   "url": "https://www.prensaaseguradora.com/post/ssn-la-producci%C3%B3n-de-octubre-cay%C3%B3-5-mensual-pero-en-alza-en-riesgos-del-trabajo",
-   "source": "Prensa Aseguradora",
-   "date": "2026-12-11",
-   "date_label": "11 dic 2026"
+   "title": "IF-2026-1174656451-APN-GEYE#SSN – Información Estadística de Seguros de Retiro al 30 de septiembre de 2026. Contiene información del total del mercado y por aseguradora de las reservas matemáticas, cantidad de pólizas y certificados, cantidad de asegurados y rentistas.",
+   "url": "https://elseguroenaccion.com.ar/if-2026-1174656451-apn-geyessn-informacion-estadistica-de-seguros-de-retiro-al-30-de-septiembre-de-2026-contiene-informacion-del-total-del-mercado-y-por-aseguradora-de-las-reservas-matematicas-ca/",
+   "source": "El Seguro en Acción",
+   "date": "2026-12-10",
+   "date_label": "10 dic 2026"
+  },
+  {
+   "title": "IF-2026-117358618-APN-GEYE#SSN – ESTIMACIÓN DE LA PRODUCCIÓN MENSUAL – OCTUBRE 2026",
+   "url": "https://elseguroenaccion.com.ar/if-2026-117358618-apn-geyessn-estimacion-de-la-produccion-mensual-octubre-2026/",
+   "source": "El Seguro en Acción",
+   "date": "2026-12-10",
+   "date_label": "10 dic 2026"
   }
  ]
 }
