@@ -1,12 +1,26 @@
 {
- "updated": "22/12/2026",
+ "updated": "23/12/2026",
  "items": [
   {
-   "title": "Después del incendio, la prueba que define a una aseguradora",
-   "url": "https://100seguro.com.ar/despues-del-incendio-la-prueba-que-define-a-una-aseguradora/",
+   "title": "Distribución geográfica de la producción: seis de cada diez pesos de primas se originan en Buenos Aires y CABA",
+   "url": "https://elseguroenaccion.com.ar/distribucion-geografica-de-la-produccion-seis-de-cada-diez-pesos-de-primas-se-originan-en-buenos-aires-y-caba/",
+   "source": "El Seguro en Acción",
+   "date": "2026-12-23",
+   "date_label": "23 dic 2026"
+  },
+  {
+   "title": "La SSN cambia las reglas del seguro automotor y habilita nuevas formas de cobertura e indemnización",
+   "url": "https://100seguro.com.ar/la-ssn-cambia-las-reglas-del-seguro-automotor-y-habilita-nuevas-formas-de-cobertura-e-indemnizacion/",
    "source": "100% Seguro",
-   "date": "2026-12-18",
-   "date_label": "18 dic 2026"
+   "date": "2026-12-22",
+   "date_label": "22 dic 2026"
+  },
+  {
+   "title": "La SSN redefine el seguro para transporte de pasajeros y posterga nuevas exigencias hasta julio de 2027",
+   "url": "https://100seguro.com.ar/la-ssn-redefine-el-seguro-para-transporte-de-pasajeros-y-posterga-nuevas-exigencias-hasta-julio-de-2027/",
+   "source": "100% Seguro",
+   "date": "2026-12-22",
+   "date_label": "22 dic 2026"
   },
   {
    "title": "SSN. Informe de Distribución Geográfica de la Producción del ejercicio 2025-2026",
@@ -23,27 +37,6 @@
    "date_label": "18 dic 2026"
   },
   {
-   "title": "IF-2026-119785664-APN-GEYE#SSN -APN-GA#SSN Circular Distribución Geográfica 2026",
-   "url": "https://elseguroenaccion.com.ar/if-2026-119785664-apn-geyessn-apn-gassn-circular-distribucion-geografica-2026/",
-   "source": "El Seguro en Acción",
-   "date": "2026-12-17",
-   "date_label": "17 dic 2026"
-  },
-  {
-   "title": "IF-2026-119728507-APN-GEYE#SSN – Tasa Testigo Rentas Vitalicias Previsionales – Diciembre de 2026",
-   "url": "https://elseguroenaccion.com.ar/if-2026-119728507-apn-geyessn-tasa-testigo-rentas-vitalicias-previsionales-diciembre-de-2026/",
-   "source": "El Seguro en Acción",
-   "date": "2026-12-17",
-   "date_label": "17 dic 2026"
-  },
-  {
-   "title": "RESOL-2026-536-APN-SSN#MEC – IMPEDIMENTO PUNTO 9 RGAA – Sr. Eduardo Julio CARRA",
-   "url": "https://elseguroenaccion.com.ar/resol-2026-536-apn-ssnmec-impedimento-punto-9-rgaa-sr-eduardo-julio-carra/",
-   "source": "El Seguro en Acción",
-   "date": "2026-12-17",
-   "date_label": "17 dic 2026"
-  },
-  {
    "title": "La SSN multa a una cooperativa de seguros con más de $41,1 millones por delegar funciones aseguradoras a un tercero no autorizado",
    "url": "https://www.apaser.com.ar/la-ssn-multa-a-una-cooperativa-de-seguros-con-mas-de-411-millones-por-delegar-funciones-aseguradoras-a-un-tercero-no-autorizado/",
    "source": "APASER",
@@ -56,6 +49,13 @@
    "source": "APASER",
    "date": "2026-11-26",
    "date_label": "26 nov 2026"
+  },
+  {
+   "title": "Vence el plazo para inscribirse al último turno del año de exámenes de competencia de la SSN",
+   "url": "https://www.apaser.com.ar/vence-el-plazo-para-inscribirse-al-ultimo-turno-del-ano-de-examenes-de-competencia-de-la-ssn/",
+   "source": "APASER",
+   "date": "2026-10-28",
+   "date_label": "28 oct 2026"
   }
  ]
 }
